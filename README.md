@@ -21,8 +21,9 @@ SBA-e-commerce-system/
 ├── package-lock.json
 ├── tsconfig.json
 └── README.md
+```
 
-Reflection
+## Reflection
 
 To build this E-Commerce Product Management System, I structured the codebase around modular separation of concerns, static type safety, and Object-Oriented Programming (OOP) principles. Using TypeScript interfaces and explicit type annotations across all modules allowed me to model the exact shape of the DummyJSON API response and prevent type mismatches before runtime. I encapsulated product properties (id, title, description, category, price, and discountPercentage) and behaviors (displayDetails() and getPriceWithDiscount()) inside a Product class, keeping product data coupled with its logic while delegating reusable calculations to standalone discountCalculator and taxCalculator utility modules.
 
