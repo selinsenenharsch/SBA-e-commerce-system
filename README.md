@@ -1,6 +1,6 @@
 # E-Commerce Product Management System
 
-A modular TypeScript application that fetches real time product data from the [DummyJSON Products API](https://dummyjson.com/docs/products), models products using Object-Oriented Programming (OOP), and calculates category-specific taxes and discounts.
+A modular TypeScript application that fetches real time product data from the [DummyJSON Products API](https://dummyjson.com/docs/products), models products using Object Oriented Programming (OOP), and calculates category specific taxes and discounts.
 
 ## Project Structure
 
@@ -25,7 +25,7 @@ SBA-e-commerce-system/
 
 ## Reflection
 
-To build this E-Commerce Product Management System, I structured the codebase around modular separation of concerns, static type safety, and Object-Oriented Programming (OOP) principles. Using TypeScript interfaces and explicit type annotations across all modules allowed me to model the exact shape of the DummyJSON API response and prevent type mismatches before runtime. I encapsulated product properties (id, title, description, category, price, and discountPercentage) and behaviors (displayDetails() and getPriceWithDiscount()) inside a Product class, keeping product data coupled with its logic while delegating reusable calculations to standalone discountCalculator and taxCalculator utility modules.
+To build this E-Commerce Product Management System, I structured the codebase around modular separation of concerns, static type safety, and Object Oriented Programming (OOP) principles. Using TypeScript interfaces and explicit type annotations across all modules allowed me to model the exact shape of the DummyJSON API response and prevent type mismatches before runtime. I encapsulated product properties (id, title, description, category, price, and discountPercentage) and behaviors (displayDetails() and getPriceWithDiscount()) inside a Product class, keeping product data coupled with its logic while delegating reusable calculations to standalone discountCalculator and taxCalculator utility modules.
 
 During development, I encountered several practical challenges that deepened my understanding of TypeScript and API integration. Initially, strict compiler settings in tsconfig.json specifically verbatimModuleSyntax and exactOptionalPropertyTypes triggered compilation errors when exporting classes and using optional statusCode?: number properties. Reviewing the compiler diagnostics helped me adjust tsconfig.json appropriately for a CommonJS setup. Another key challenge was noticing during API research that DummyJSON wraps its product array inside a { products: [...] } response object and provides discountPercentage as a whole number rather than a decimal, which required careful data extraction and percentage math verification.
 
